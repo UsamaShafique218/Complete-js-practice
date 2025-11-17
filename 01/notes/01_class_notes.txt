@@ -1,0 +1,10 @@
+1. get element by id 
+2. background color changed on click
+3. Onclick method
+4. src attribute change on click
+5. Alert
+6. console.log
+7. document.write("abc")
+8. Inner Html
+9. Inner Text
+10. print() 

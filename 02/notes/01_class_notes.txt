@@ -1,0 +1,29 @@
+1. Alert
+    
+    
+2. Data types   = total 8
+    
+    string = '' and ""
+    number =  0 to 9
+    boolean = true or false
+    array = []
+    objects = {}
+    function = function(){}   or arrow func:  ()=>{}
+    undefined = undefined
+    null = null                      
+
+Note: Dynamic Value and Hard codded values
+
+**************************************************************
+
+3. Arthmetic Operators
+    
+    + - * / % , ++ , --, **
+
+    BODMAS
+        Brackets = [] {} ()
+        Order    
+        Division
+        Multi
+        Add
+        Sub
