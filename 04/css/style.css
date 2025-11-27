@@ -1,0 +1,24 @@
+ body {
+            background: #e9f5e9;
+        }
+
+        .section-box {
+            background: white;
+            border-radius: 8px;
+            padding: 18px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+
+        .orig-box {
+            background: #0d2b57;
+            color: white;
+            border-radius: 8px;
+            padding: 20px;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .btn-custom {
+            width: 48%;
+            margin-bottom: 10px;
+        }

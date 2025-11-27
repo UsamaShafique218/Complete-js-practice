@@ -10,4 +10,7 @@
     null = null                      
 
 Note: Dynamic Value and Hard codded values
- 
+
+
+== check only values
+=== check number and data type

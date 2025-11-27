@@ -1,0 +1,16 @@
+Data types   = total 8
+    
+  1. string = '' and ""
+  2. number =  0 to 9
+  3. boolean = true or false
+  4. array = []
+  5. objects = {}
+  6. function = function(){}   or arrow func:  ()=>{}
+  7. undefined = undefined
+  8. null = null                      
+
+Note: Dynamic Value and Hard codded values
+
+
+== check only values
+=== check number and data type
